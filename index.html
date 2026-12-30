@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OtoDefter – Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --ink: #1f2933;
+      --muted: #5b6770;
+      --accent: #b5542d;
+      --border: #e7e0d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14181c;
+        --card: #1c2228;
+        --ink: #e8edf2;
+        --muted: #9aa7b2;
+        --accent: #e88a5a;
+        --border: #2c353d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 15.5px;
+    }
+    p { margin: 0 0 10px; }
+    ul { margin: 6px 0 10px; padding-left: 22px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); }
+    .note {
+      background: rgba(181, 84, 45, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    .placeholder {
+      background: #ffe066;
+      color: #1f2933;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>OtoDefter – Gizlilik Politikası</h1>
+    <p>Son güncelleme: 30 Aralık 2026 &nbsp;·&nbsp; Yürürlük tarihi: 30 Aralık 2026</p>
+  </header>
+
+  <section class="card">
+    <h2>1. Genel Bakış</h2>
+    <p>
+      Bu Gizlilik Politikası, <strong>OtoDefter</strong> (paket adı:
+      <code>com.oto.defter</code>) mobil uygulamasını kullandığınızda kişisel
+      verilerinizin nasıl işlendiğini açıklar. Uygulama, geliştirici
+      <strong>tahazra</strong> tarafından sunulmaktadır.
+    </p>
+    <p>
+      OtoDefter'de hesap oluşturmanız veya giriş yapmanız gerekmez. Araç
+      bilgileriniz, masraf kayıtlarınız, hatırlatmalarınız ve ayarlarınız
+      <strong>yalnızca cihazınızda</strong> saklanır ve tarafımıza gönderilmez.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>2. Cihazınızda Saklanan Veriler</h2>
+    <p>Aşağıdaki veriler uygulamanın cihaz içi SQLite veritabanında ve cihaz ayarlarında tutulur:</p>
+    <ul>
+      <li>Araç bilgileri (marka/model, yıl, plaka, yakıt tipi, kilometre)</li>
+      <li>Masraf kayıtları (yakıt, bakım, muayene, sigorta, onarım, diğer)</li>
+      <li>Hatırlatmalar ve bildirim ayarları</li>
+      <li>Uygulama tercihleri (tema, dil, para birimi, ana ekran düzeni)</li>
+      <li>Ayarladıysanız uygulama kilidi PIN'i</li>
+    </ul>
+    <p>
+      Bu veriler tarafımızca görüntülenemez, sunucularımıza aktarılmaz ve
+      üçüncü kişilerle paylaşılmaz. Uygulamadan kendi isteğinizle
+      dışa aktardığınız (CSV veya JSON yedek) dosyalar yalnızca sizin
+      seçtiğiniz konuma kaydedilir ya da sizin seçtiğiniz uygulamaya iletilir.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>3. Reklamlar (Google AdMob)</h2>
+    <p>
+      Uygulamanın ücretsiz sürümü, <strong>Google AdMob</strong> aracılığıyla
+      reklam gösterir. Reklamların sunulması ve ölçümlenmesi sırasında Google,
+      aşağıdakiler gibi verileri işleyebilir:
+    </p>
+    <ul>
+      <li>Reklam kimliği (Advertising ID) veya diğer cihaz tanımlayıcıları</li>
+      <li>Cihaz türü, işletim sistemi sürümü, dil ve IP adresi (yaklaşık konum tespiti için)</li>
+      <li>Reklam gösterimi ve tıklama gibi etkileşim bilgileri, çökme ve performans verileri</li>
+    </ul>
+    <p>
+      Bu veriler Google tarafından kendi gizlilik politikası kapsamında
+      işlenir:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
+      Reklam tercihlerinizi cihazınızın Google ayarlarından (Reklamlar →
+      Reklam kimliğini sil / kişiselleştirilmiş reklamları kapat) yönetebilirsiniz.
+    </p>
+    <div class="note">
+      Uygulama içinden <strong>"Reklamsız Kullanım"</strong> satın aldığınızda
+      reklam yüklenmez ve reklam amaçlı veri toplanmaz.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>4. Uygulama İçi Satın Alma</h2>
+    <p>
+      "Reklamsız Kullanım" satın alımı <strong>Google Play Faturalandırma</strong>
+      üzerinden gerçekleşir. Ödeme bilgileriniz (kart numarası vb.) yalnızca
+      Google tarafından işlenir; bu bilgilere erişimimiz yoktur ve bunları
+      saklamayız. Satın alma durumu yalnızca reklamları kapatmak amacıyla
+      cihazınızda tutulur.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>5. Cihaz İzinleri</h2>
+    <ul>
+      <li><strong>Bildirimler (POST_NOTIFICATIONS):</strong> Hatırlatmaları göstermek için; izin vermezseniz hatırlatma bildirimi gösterilmez.</li>
+      <li><strong>Cihaz yeniden başlatma (RECEIVE_BOOT_COMPLETED):</strong> Hatırlatmalarınızın yeniden başlatma sonrası yeniden planlanması için.</li>
+      <li><strong>Titreşim (VIBRATE):</strong> Bildirimler için.</li>
+      <li><strong>İnternet (INTERNET):</strong> Reklamların yüklenmesi ve Google Play satın alma işlemleri için.</li>
+    </ul>
+    <p>
+      Hatırlatma bildirimleri cihazınızda yerel olarak planlanır; bu amaçla
+      sunucularımıza hiçbir veri gönderilmez.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>6. Verilerin Korunması, Saklanması ve Silinmesi</h2>
+    <ul>
+      <li>Verileriniz cihazınızın uygulamaya özel dizininde saklanır.</li>
+      <li>Uygulamadaki <strong>Ayarlar → Tüm Verileri Sil</strong> seçeneğiyle tüm kayıtlarınızı anında silebilirsiniz.</li>
+      <li>Uygulamayı cihazınızdan kaldırdığınızda cihazdaki tüm verileriniz kalıcı olarak silinir.</li>
+      <li>Cihazınızda saklanan verileri erişimi olmayan kişilerden korumak için isteğe bağlı uygulama kilidi (PIN) kullanabilirsiniz.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>7. Haklarınız (KVKK ve GDPR)</h2>
+    <p>
+      6698 sayılı KVKK ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR)
+      kapsamında işlenen kişisel verilerinizle ilgili olarak bilgi talep etme,
+      erişme, düzeltme ve silme haklarına sahipsiniz. Uygulamanın çalışma
+      şekli gereği kişisel verileriniz yalnızca cihazınızda bulunduğundan,
+      bu hakları uygulama içindeki silme ve dışa aktarma özellikleriyle
+      doğrudan kullanabilirsiniz. Reklam ve satın alma süreçlerine ilişkin
+      talepleriniz için Google'ın gizlilik araçlarına da başvurabilirsiniz.
+      Diğer sorularınız için aşağıdaki iletişim adresinden bize ulaşabilirsiniz.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>8. Çocukların Gizliliği</h2>
+    <p>
+      Uygulama çocuklara yönelik değildir ve bilerek 13 yaşından küçük
+      çocuklardan kişisel veri toplamaz. Uygulama hesap veya kişisel alan
+      bilgisi istemez.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>9. Değişiklikler</h2>
+    <p>
+      Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler
+      bu sayfada yeni "Son güncelleme" tarihiyle yayımlanır. Uygulamayı
+      kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz
+      anlamına gelir.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>10. İletişim</h2>
+    <p>
+      Gizlilikle ilgili her türlü soru, görüş ve talebiniz için:
+    </p>
+    <p>
+      <strong>Geliştirici:</strong> tahazra<br>
+      <strong>E-posta:</strong>
+      <a href="mailto:enesgul13@gmail.com">enesgul13@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2026 OtoDefter · Bu politika gizliliğinize saygıyla hazırlanmıştır.
+  </footer>
+</main>
+</body>
+</html>
